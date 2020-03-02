@@ -1,2 +1,1 @@
-Welcome to the Lap-trinh-ung-dung-web wiki!
-![tml](https://scontent.fsgn8-1.fna.fbcdn.net/v/t1.0-9/87880581_2556659771242262_2706842338746957824_n.jpg?_nc_cat=102&_nc_sid=85a577&_nc_ohc=cX3p06aYcxoAX-ptSD3&_nc_ht=scontent.fsgn8-1.fna&oh=4e0e20d5d2230e68a051d43ecd430f3f&oe=5EB6B05E)
+Hế lô mí cưng
